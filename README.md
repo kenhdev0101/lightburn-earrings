@@ -19,10 +19,10 @@ There are no runtime dependencies beyond Python's standard library. `scripts/ins
 
 ## Give your agent this GitHub URL
 
-After publishing this standalone repository to GitHub, give your agent its HTTPS URL and this prompt (replace the URL):
+Give your agent this repository's HTTPS URL and prompt:
 
 ```text
-Use the lightburn-earrings-setup skill to safely inspect and install https://github.com/OWNER/lightburn-earrings. Show the dry-run writes first; install only after I confirm.
+Use the lightburn-earrings-setup skill to safely inspect and install https://github.com/kenhdev0101/lightburn-earrings. Show the dry-run writes first; install only after I confirm.
 ```
 
 The setup skill requires a GitHub HTTPS URL, clones only to `~/Library/Application Support/LightBurnEarrings/source`, and does not require a GitHub plugin. It checks an existing clone's origin and cleanliness before a fast-forward-only update; it will not overwrite an arbitrary folder or a dirty clone.
@@ -30,7 +30,7 @@ The setup skill requires a GitHub HTTPS URL, clones only to `~/Library/Applicati
 ### Manual clone and setup
 
 ```zsh
-git clone https://github.com/OWNER/lightburn-earrings "$HOME/Library/Application Support/LightBurnEarrings/source"
+git clone https://github.com/kenhdev0101/lightburn-earrings "$HOME/Library/Application Support/LightBurnEarrings/source"
 cd "$HOME/Library/Application Support/LightBurnEarrings/source"
 scripts/install-macos.sh --dry-run
 scripts/install-macos.sh
