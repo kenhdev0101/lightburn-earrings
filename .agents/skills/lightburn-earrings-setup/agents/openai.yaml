@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install LightBurn Earrings"
+  short_description: "Install the CLI and operational skill"
+  default_prompt: "Use $lightburn-earrings-setup to install LightBurn Earrings from this GitHub repository URL."

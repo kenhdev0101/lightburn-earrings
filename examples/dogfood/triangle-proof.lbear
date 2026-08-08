@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-08-08T20:36:01.884825+00:00",
+  "earrings": [
+    {
+      "anatomy": [
+        {
+          "id": "e46bc0d8-39ae-46b6-90b1-e74d1bacb82c",
+          "kind": "polygon",
+          "name": "Triangle",
+          "operation": "cut",
+          "points": "115,40 123,40 119,48",
+          "x": 0.0,
+          "y": 0.0
+        }
+      ],
+      "id": "108fc271-62fc-4c64-b1d2-af4f02599a50",
+      "name": "Triangle Proof Earring",
+      "notes": "Live corrected append proof"
+    }
+  ],
+  "name": "Triangle Proof",
+  "operations": [
+    {
+      "color": "#000000",
+      "id": "cut",
+      "kind": "cut",
+      "name": "Cut",
+      "passes": 1,
+      "power_pct": 60,
+      "speed_mm_s": 15
+    },
+    {
+      "color": "#0000ff",
+      "id": "engrave",
+      "kind": "engrave",
+      "name": "Engrave",
+      "passes": 1,
+      "power_pct": 20,
+      "speed_mm_s": 150
+    }
+  ],
+  "profile": null,
+  "repair_history": [],
+  "schema": "lightburn-earrings/v1"
+}

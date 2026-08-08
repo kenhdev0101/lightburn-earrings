@@ -1,0 +1,108 @@
+{
+  "created_at": "2026-08-08T20:26:31.759157+00:00",
+  "earrings": [
+    {
+      "anatomy": [
+        {
+          "id": "8204b2a0-f588-48b1-9faa-cf0fb353478d",
+          "kind": "circle",
+          "name": "Hook Hole",
+          "operation": "cut",
+          "radius": 1.2,
+          "x": 20.0,
+          "y": 11.0
+        },
+        {
+          "height": 34.0,
+          "id": "c8bbc768-33aa-487f-b9f2-dc406715ff16",
+          "kind": "ellipse",
+          "name": "Leaf Body",
+          "operation": "cut",
+          "width": 18.0,
+          "x": 20.0,
+          "y": 30.0
+        },
+        {
+          "id": "28fb4a3a-d624-4124-8805-dcc2a6c4c6e1",
+          "kind": "line",
+          "name": "Center Vein",
+          "operation": "engrave",
+          "x": 20.0,
+          "x2": 21.0,
+          "y": 16.0,
+          "y2": 44.0
+        }
+      ],
+      "id": "90d07e45-68c6-4b72-940f-38a623a5acd7",
+      "name": "Willow Drop",
+      "notes": "First hand-built design"
+    },
+    {
+      "anatomy": [
+        {
+          "id": "b6b967af-17e7-4811-8b29-ff5d668ed266",
+          "kind": "circle",
+          "name": "Hook Hole",
+          "operation": "cut",
+          "radius": 1.2,
+          "x": 55.0,
+          "y": 11.0
+        },
+        {
+          "id": "f7c8832d-57f9-4661-8764-d11e9a4c4ebf",
+          "kind": "circle",
+          "name": "Sun Body",
+          "operation": "cut",
+          "radius": 14,
+          "x": 55.0,
+          "y": 29.0
+        },
+        {
+          "id": "67c784f1-725e-494b-ab10-6dc270817e42",
+          "kind": "circle",
+          "name": "Inner Halo",
+          "operation": "engrave",
+          "radius": 8,
+          "x": 55.0,
+          "y": 29.0
+        },
+        {
+          "id": "3beaff4b-0a1d-4347-bc71-ba750b0e33c3",
+          "kind": "circle",
+          "name": "Center Mark",
+          "operation": "engrave",
+          "radius": 2.5,
+          "x": 55.0,
+          "y": 29.0
+        }
+      ],
+      "id": "55fd34b0-aa22-4b78-bfd5-a71fe6fde6bd",
+      "name": "Sunburst Drop",
+      "notes": "Dogfood mockup; dimensions in millimeters"
+    }
+  ],
+  "name": "Dogfood Earring Collection",
+  "operations": [
+    {
+      "color": "#000000",
+      "id": "cut",
+      "kind": "cut",
+      "name": "Cut",
+      "passes": 1,
+      "power_pct": 60,
+      "speed_mm_s": 15
+    },
+    {
+      "color": "#0000ff",
+      "id": "engrave",
+      "kind": "engrave",
+      "name": "Engrave",
+      "passes": 1,
+      "power_pct": 20,
+      "speed_mm_s": 150
+    }
+  ],
+  "profile": null,
+  "repair_history": [],
+  "schema": "lightburn-earrings/v1"
+}
